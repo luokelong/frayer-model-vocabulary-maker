@@ -1,0 +1,8 @@
+{
+  "name": "Frayer Model Vocabulary Maker",
+  "description": "Customizable 100% vector Frayer Model vocabulary worksheet maker focused on phonics, syllables, etymology, and academic context.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

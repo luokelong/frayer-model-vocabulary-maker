@@ -1,3 +1,5 @@
+> This project is a branch tool of **[Print-Ready Tools: Turn Any Idea Into a Form-based Vector PDF Generator](https://printreadytool.com/)**. Visit [https://printreadytool.com/](https://printreadytool.com/) to explore more Form-based and Vector-based PDF Generators.
+
 # Frayer Model Vocabulary Maker
 
 Build customizable, print-ready Frayer Model vocabulary worksheets in seconds right from your browser. **Frayer Model Vocabulary Maker** helps high school students, GRE/SAT test takers, adult learners, and educators master advanced English vocabulary through syllable and phonics decoding, Greek and Latin root logic, and deep contextual contrast—exported as 100% vector PDFs for US Letter and A4 paper.
